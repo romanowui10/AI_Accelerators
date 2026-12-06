@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {"name":"release", "displayName":"Release (CUDA sm_61)", "generator":"Ninja", "binaryDir":"${sourceDir}/cmake-build-release", "cacheVariables":{"CMAKE_BUILD_TYPE":"Release", "ENABLE_CUDA":"ON", "CMAKE_CUDA_ARCHITECTURES":"61"}}
+  ],
+  "buildPresets":[{"name":"release", "configurePreset":"release"}]
+}

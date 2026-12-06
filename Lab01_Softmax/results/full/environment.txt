@@ -1,0 +1,23 @@
+Expected CPU: AMD Ryzen 5 5600 (6 physical cores; verify on host)
+PROCESSOR_IDENTIFIER: AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD
+OpenMP available processors: 12
+OpenMP maximum tested threads: 6
+OpenMP macro: 200203
+C++ compiler: MSVC 19.44.35230.0
+CMake: 4.3.1
+Build: NDEBUG defined (use Release)
+CPU target options: /arch:AVX2 /fp:precise; CMake Release MSVC defaults (/O2 etc.); OpenMP via CMake
+GPU: NVIDIA GeForce GTX 1060 6GB
+Compute capability: 6.1
+GPU memory bytes: 6442319872
+CUDA compiler: 12.9.41
+CUDA driver API version: 13000
+CUDA runtime version: 12090
+CUDA architecture: 61 (default project target); no fast math
+Warmup: 2; repetitions: 7; median; CPU steady_clock; GPU CUDA events (kernel only)
+Input: float32 row-major, seed 2026, random [-8,8], first row uniform 1000, second row shifted by 1000
+Reference: independent float32 CPU pairwise sum
+OMP+SIMD uses 4 threads; vector exp is not used (scalar std::exp)
+GFLOPS model: M*(4*N-1), exp counted as one, max comparisons excluded
+GB/s model: 8*M*N useful bytes, not measured DRAM traffic
+Relative error denominator: max(abs(reference),1e-12)
